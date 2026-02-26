@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(44, 43, 43);
+    font-family: Cardo, serif;
+    padding: 50px;
+    color: rgb(245, 241, 241);
+}
+h1 {
+    font-size: 50px;
+    color: red;
+    text-align: center;
+    font-family: Caudex, serif;
+}
+footer {
+    text-align: center;
+    margin-top: 50px;
+    color: maroon;
+
+}
+a {
+    color: firebrick;
+    text-decoration: underline;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-display: fallback;
+}
+button {
+   background-color: darkgray;
+    cursor: pointer;
+}
